@@ -1,0 +1,70 @@
+{
+  "study_id": "AS-035",
+  "title": "All-Sky Gaia DR4 3D Tilted Kozai-Lidov Triple Star Systems and Disk-Carving Eccentric Young Stellar Object Orbits",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "generated_utc": "2026-12-07T16:22:56Z",
+  "line_endings": "LF",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 3175,
+      "sha256": "7a9ab15b810827f876fd443cd7ec5a150b7260055e871adbbfa9e5521d7d4bad"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 678,
+      "sha256": "f876b9492777e3eacd391561d9c406abc9d21428f1f67acd37fd140ad809a255"
+    },
+    {
+      "path": "figures/fig1_3d_triples_mutual_inclination_and_stability.png",
+      "bytes": 927982,
+      "sha256": "75a5cf3cbd075b6ba015b10779b2d8377433e2beb91bede496e52f6f9f948abd"
+    },
+    {
+      "path": "figures/fig2_yso_eccentric_disks_and_live_tess.png",
+      "bytes": 1626474,
+      "sha256": "778fecff167c2f893602494809179c39d3d426c7a62873ba121179e65c36b31a"
+    },
+    {
+      "path": "figures/gold12_triples_yso_cutout_sheet.png",
+      "bytes": 2144158,
+      "sha256": "dabfc948ffa9aef988088e7dec982765c749ae703b61eafb3ca545597c136a28"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6950,
+      "sha256": "9a9f12c2a4a405f3c12760c4e6fefb7744c1e095e8303d152cb1565e89a9144b"
+    },
+    {
+      "path": "tables/as035_full3d_triples_37.csv",
+      "bytes": 36575,
+      "sha256": "3a0bc211c9e878514d652d5366f6fe44de1a6618cb60b1823f6ef49b336610da"
+    },
+    {
+      "path": "tables/as035_systematic_audit_summary.csv",
+      "bytes": 4004,
+      "sha256": "26baccc4e868f7e51581dff96f223e5d2fbeca58809b4ae9a7a0af2e75f12fb6"
+    },
+    {
+      "path": "tables/as035_yso_orbits_enriched_238.csv",
+      "bytes": 130627,
+      "sha256": "cbc1aa33fc0171b75258bfac86a560eadbc3a97eb3267278943dee9bb014ecc9"
+    },
+    {
+      "path": "tables/gold12_3d_triples_and_yso_orbits.csv",
+      "bytes": 8623,
+      "sha256": "2eeee4895e9aad8d38059e1ae98597b7709774c02f8be94053a1a29d920f2710"
+    },
+    {
+      "path": "verify_as035.py",
+      "bytes": 15007,
+      "sha256": "27636acdeaeb35d4a7108be9b6317858e9546f4dbe0753e8726e903bb8a8e8fe"
+    }
+  ]
+}

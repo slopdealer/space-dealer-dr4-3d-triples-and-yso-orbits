@@ -1,0 +1,48 @@
+# All-Sky Gaia DR4 3D Tilted Kozai-Lidov Triple Star Systems and Disk-Carving Eccentric Young Stellar Object Orbits (Space Dealer Study AS-035)
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
+**Date:** 2026-12-07  
+**License:** MIT  
+**Full Paper:** https://slopdealer.com/research/papers/as-035/
+
+## Overview
+
+This open-data archive accompanies Space Dealer Astronomy Study AS-035, an all-sky Gaia Data Release 4 (DR4) study uniting two under-explored orbital frontiers:
+
+1. **Track A (`gaiadr4.nss_multiple_orbits_supp`, 1,153 rows; 37 full-3D double-orbit triples):**
+   - **Machine-Precision Clean Control (`1,190 / 1,190` orbits):** Direct Binnendijk Thiele-Innes inversion of `(A, B, F, G)` reproduces Gaia DR4 Campbell orbital elements (`semi_major_axis`, `inclination`, `pos_ascending_node`, `arg_periastron`) to `< 1.1e-12 deg` across all `1,153` Orbit 1 solutions (`732` `OrbitalAlternativeAcceleration`, `384` `OrbitalAlternativeJerk`, `37` `OrbitalAlternativeMultiple`) and all `37` Orbit 2 solutions, proving `nss_multiple_orbits_supp` is completely free of both the `B <-> F` transpose bug and the `Acceleration`/`Jerk` index-shift bug.
+   - **3D Mutual Inclinations and Dynamics (`37` triples):** Evaluating exact spherical mutual inclinations across both 180-deg astrometric ascending-node branches reveals `10 / 37` triples guaranteed inside the von Zeipel-Lidov-Kozai (ZLK) instability window (`39.23 <= Phi <= 140.77 deg`), `7 / 37` with `|i_1 - i_2| > 35 deg`, `7 / 37` `eROSITA eRASS1` soft X-ray detections, and `30 / 37` absent from `AAVSO VSX`.
+   - **Headline Dynamical Discoveries:**
+     - Retrograde triple `DR4 5069506309295067520` (`31.55 d, e = 0.572` inside `3,273 d, e = 0.731`) exhibits a collapsed 1.7-deg ascending-node ambiguity (`Phi = 126.6 deg` or `128.3 deg`) and unquenched octupole ZLK pumping to `e_in = 0.85`.
+     - Tight `2.450 d` `SB2` triple `DR4 6627131376632434048` (`0.92 + 0.84 M_sun` inside `2,252 d`, `Phi = 54.7` or `117.5 deg`) is shielded by 1PN General Relativistic apsidal precession (`GR / ZLK = 5.20`), quenching ZLK eccentricity surges from `e_max = 0.682` down to `0.303`, while live TESS Sector 68 photometry rules out deep eclipses (`< 0.03%`).
+     - Direct 3-body Newtonian N-body integration proves the compact `651 d + 1,892 d` (`P_out / P_in = 2.91`, `MA01 = 0.40`) solution for near-naked-eye X-ray triple `DR4 3655232162074696192` (`G = 6.36`, resolved `1.28"` Gaia neighbor) disrupts catastrophically in `5.6 yr` (`1.1` outer orbits, prograde) to `85.8 yr` (`16.6` outer orbits, retrograde), confirming that Gaia's primary `1,089 d + Jerk` solution in `nss_multiple_orbits` is physically preferred.
+     - Naked-eye southern stars `gamma Tuc` (`DR4 6492406743706907776`, `G = 3.89`, `22.8 pc`, `Phi = 46.5/131.5 deg`) and `nu Pic` (`DR4 5496149737501023616`, `G = 5.58`, `51.5 pc`, `t_k = 13.5 yr`) are resolved as X-ray-active 3D hierarchical triples.
+
+2. **Track B (`vari_yso` cross-matched with `nss_two_body_orbit`, 4,268 rows / 3,725 unique YSOs):**
+   - **The `nss_masses` Join-Key Trap and PMS Isochrone Gap:** Joining `nss_two_body_orbit` (`solution_id = 0x3c1523d0b0874041`) to `nss_masses` (`solution_id = 0x3c1523d0b0870021`, offset `Delta = -16,416`) on `(source_id, solution_id)` suffers a `100.0%` (`0 / 4,268`) silent null-join omission. Correcting the join key to `source_id` recovers `3,043 / 3,725` (`81.7%`) YSOs (`682` remain genuinely absent), yet `96.1%` (`3,579 / 3,725`) still lack an exact point-estimate companion mass `m_2` (`146 / 3,725 = 3.92%` receive exact `m_2`) and `97.4%` (`2,974 / 3,054`) of rows rely on main-sequence or giant evolutionary isochrones rather than pre-main-sequence tracks.
+   - **The AllWISE W3/W4 Nebula Contamination Trap:** Across `232` AllWISE-matched enriched YSOs (`92` `eRASS1` X-ray detections, `120` non-VSX), `85 / 232` (`36.6%`) trigger strict artifact/nebula flags (`w3rchi2 > 5`, `cc_flags != '0000'`, or `ext_flg > 0`) and `48 / 232` (`20.7%`) trigger direct W3/W4 extended-nebula contamination. Inside the warm-disk regime (`W1 - W3 > 1.5`), `5 / 9` (`55.6%`) raw candidates are rejected as nebular impostors (`w3rchi2 = 8.9-214.4`, `ext_flg = 1-3`), isolating `4` pristine point-source warm-disk eccentric binaries (`w3rchi2 = 0.52-2.33`, `ext_flg = 0`).
+   - **Live TESS Activity Confirmation:** Live NASA TESS photometry confirms `9.8%` peak-to-peak modulation (`P_rot = 6.34 d`) in uncatalogued non-VSX Orion OB1 warm-disk SB1 `DR4 3220189976861927808`, `3.2%` detached dips (`P = 2.27 d`) in Orion Herbig Ae binary `HD 290409` (`DR4 3221803269657702400`), `14.1%` dipper swings (Cody `M = +0.314`) plus a `+21%` flare in Upper Sco eccentric binary `EPIC 203354381` (`DR4 6045818685674325760`, `e = 0.731`), and classic accretion bursts (`M = -0.306`, `P_rot = 4.61 d`) in Orion X-ray binary `DR4 3222441772379447424`.
+
+## Archive Contents
+
+| Path | Description |
+| --- | --- |
+| `tables/gold12_3d_triples_and_yso_orbits.csv` | Gold 12 visually verified, isolated (`iso_3arcsec_n = 0`), live-TESS-confirmed flagship catalog (`6` Track A 3D Kozai-Lidov triples + `6` Track B clean YSO orbits) |
+| `tables/as035_full3d_triples_37.csv` | All `37` full-3D double-orbit triples from `gaiadr4.nss_multiple_orbits_supp` with exact mutual inclination bounds, both 180-deg node branches, MA01 stability margins, secular octupole + 1PN GR integrations, and 3-body N-body verdicts |
+| `tables/as035_yso_orbits_enriched_238.csv` | Enriched `238` Gaia DR4 YSO binary orbits with AllWISE `w3rchi2`/`w4rchi2`/`ext_flg`/`cc_flags` nebula-trap audit flags, recovered `source_id`-joined `nss_masses`, eRASS1 X-rays, and VSX status |
+| `tables/as035_systematic_audit_summary.csv` | Summary audit table covering the `1,190`-orbit Thiele-Innes clean control, the `nss_masses` join-key and PMS isochrone audit, and the AllWISE W3/W4 nebula-trap rejection rates |
+| `figures/fig1_3d_triples_mutual_inclination_and_stability.png` | 300-DPI Track A diagnostic figure: `(P_out/P_in, Phi)` stability map, machine-precision Thiele-Innes clean-control proof, and 1PN GR quenching vs. 3-body N-body disruption |
+| `figures/fig2_yso_eccentric_disks_and_live_tess.png` | 300-DPI Track B diagnostic figure: all-sky 4,268 YSO `(P, e)` census, AllWISE `W1 - W3` vs. `w3rchi2` nebula trap, and 4 live NASA TESS light curves |
+| `figures/gold12_triples_yso_cutout_sheet.png` | 300-DPI 12-panel `30" x 30"` optical/NIR sky cutout sheet (`LS-DR10`, `PS1-gri`, `DSS2-Red`, `2MASS-JHK`; `min pixel_std = 37.1`) |
+| `verify_as035.py` | Standalone pure-Python-stdlib 16-check integrity and scientific invariant verification suite |
+| `manifest.json` | LF-normalized SHA-256 checksum manifest of all archive files |
+
+## Independent Verification
+
+Run the zero-dependency verification script using any Python 3 interpreter:
+
+```bash
+python verify_as035.py
+```
+
+Expected output: `SUMMARY: 16/16 PASS`.

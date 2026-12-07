@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "All-Sky Gaia DR4 3D Tilted Kozai-Lidov Triple Star Systems (nss_multiple_orbits_supp) and Disk-Carving Eccentric Young Stellar Object Orbits (AS-035)"
+message: "If you use these catalogs, dynamical stability tables, AllWISE nebula-trap audits, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-035/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-3d-triples-and-yso-orbits"
