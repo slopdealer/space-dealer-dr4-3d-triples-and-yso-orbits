@@ -5,6 +5,8 @@
 **License:** MIT  
 **Full Paper:** https://slopdealer.com/research/papers/as-035/
 
+> **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; prior designations are credited for 5 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study AS-035, an all-sky Gaia Data Release 4 (DR4) study uniting two under-explored orbital frontiers:
@@ -46,3 +48,18 @@ python verify_as035.py
 ```
 
 Expected output: `SUMMARY: 16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 8 objects with a specific SIMBAD type or at least five references: **3** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **5** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `3221803269657702400` | J052705.5+002508 | HD 290409 | Orion-type variable | 52 | **Known Object (Independent Recovery).** Already in the literature as Herbig Ae/Be star HD 290409, spectroscopic binary and TESS dipper (SIMBAD: HD 290409, 52 references). This row is an independent recovery, not a new discovery. Named in the original text as HD 290409. |
+| `3220189976861927808` | J052702.0-013053 | 2MASS J05270195-0130533 | young stellar object | 18 | **Known Object (Independent Recovery).** Already in the literature as young stellar object SB in Orion, G8V+K4V binary (SIMBAD: 2MASS J05270195-0130533, 18 references). This row is an independent recovery, not a new discovery. |
+| `6002929902484820992` | J153722.7-401800 | IRAS 15340-4008 | spectroscopic binary | 15 | **Known Object (Independent Recovery).** Already in the literature as Sco-Cen young star IRAS 15340-4008, Gaia DR3 SB and TESS dipper (SIMBAD: IRAS 15340-4008, 15 references). This row is an independent recovery, not a new discovery. |
+| `6492406743706907776` | J231725.7-581407 | * gam Tuc | high proper-motion star | 172 | Status unchanged. Named in the original text as HD 219571. |
+| `5496149737501023616` | J062255.7-562212 | * nu. Pic | eruptive variable | 63 | Status unchanged. Named in the original text as HD 45229. |
+| `6045818685674325760` | J162627.9-262516 | UCAC4 318-090278 | young stellar object | 13 | Status unchanged. Named in the original text as EPIC 203354381. |
+| `5069506309295067520` | J024551.2-275237 | TYC 6436-119-1 | star | 5 | Status unchanged. |
+| `5868524535964325376` | J132437.7-614616 | 2MASS J13243778-6146160 | emission-line star | 5 | Status unchanged. |
