@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; prior designations are credited for 5 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study AS-035, an all-sky Gaia Data Release 4 (DR4) study uniting two under-explored orbital frontiers:
@@ -63,3 +65,14 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `6045818685674325760` | J162627.9-262516 | UCAC4 318-090278 | young stellar object | 13 | Status unchanged. Named in the original text as EPIC 203354381. |
 | `5069506309295067520` | J024551.2-275237 | TYC 6436-119-1 | star | 5 | Status unchanged. |
 | `5868524535964325376` | J132437.7-614616 | 2MASS J13243778-6146160 | emission-line star | 5 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `3222441772379447424` | J053818.8+005219 | Gaia DR3 3222441772379447424 | AAVSO VSX | YSO | 0.03 |
+| `6492406743706907776` | J231725.7-581407 | MSC 23174-5814 (component A; gam Tuc) | Multiple Star Catalog | 3 components listed | 1.42 |
