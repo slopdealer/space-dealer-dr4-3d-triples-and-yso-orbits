@@ -9,12 +9,12 @@
     {
       "path": ".zenodo.json",
       "bytes": 3175,
-      "sha256": "7a9ab15b810827f876fd443cd7ec5a150b7260055e871adbbfa9e5521d7d4bad"
+      "sha256": "4de58693aa68fbec8497173d839cc030886fe9cc20db6e66145868655feb4402"
     },
     {
       "path": "CITATION.cff",
       "bytes": 678,
-      "sha256": "f876b9492777e3eacd391561d9c406abc9d21428f1f67acd37fd140ad809a255"
+      "sha256": "f903876e7a49710a770eff25f27a47a017a1511f0ac4f0e289379fe936114164"
     },
     {
       "path": "figures/fig1_3d_triples_mutual_inclination_and_stability.png",
@@ -38,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11596,
-      "sha256": "7df4e6984d008b26f7dff4dee82e50ccf5fd31ec601bbf1d694174d8d188a2b9"
+      "bytes": 12730,
+      "sha256": "9bbb7fa4da850df07d1e9b35cea50bd7efa060345d48a7aedd2555bd4b680c15"
     },
     {
       "path": "tables/as035_full3d_triples_37.csv",

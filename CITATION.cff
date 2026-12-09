@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "All-Sky Gaia DR4 3D Tilted Kozai-Lidov Triple Star Systems (nss_multiple_orbits_supp) and Disk-Carving Eccentric Young Stellar Object Orbits (AS-035)"
+title: "Gaia DR4 Supplementary Multiple-Orbit Triples and Young-Star Binary Orbits: Mutual Inclinations, a Join-Key Note and an Infrared-Nebula Trap (AS-035)"
 message: "If you use these catalogs, dynamical stability tables, AllWISE nebula-trap audits, or verification scripts, please cite this study."
 type: dataset
 authors:
