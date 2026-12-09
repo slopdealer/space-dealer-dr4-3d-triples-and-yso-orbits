@@ -11,6 +11,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study AS-035, an all-sky Gaia Data Release 4 (DR4) study uniting two under-explored orbital frontiers:
@@ -78,6 +80,15 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 |---|---|---|---|---|---|
 | `3222441772379447424` | J053818.8+005219 | Gaia DR3 3222441772379447424 | AAVSO VSX | YSO | 0.03 |
 | `6492406743706907776` | J231725.7-581407 | MSC 23174-5814 (component A; gam Tuc) | Multiple Star Catalog | 3 components listed | 1.42 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: for **2** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `5496149737501023616` | J062255.7-562212 | Unchanged: Gold Discovery | A companion to nu Pic was previously suggested only by the proper motion anomaly of Kervella et al. (2019); it has a WDS entry (06229-5622), and the two orbits reported here are new. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.1 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `6002929902484820992` | J153722.7-401800 | Unchanged: Known Object (Independent Recovery) | The 34.8-day spectroscopic orbit of this young star was first published in Gaia DR3 (Gaia Collaboration, Arenou et al. 2023); Gaia DR4 adds the inclination and companion mass. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 26.2 against 26.8 needed; parallax significance 504.9 against 575.5 needed; eccentricity error 0.042 against a maximum of 0.036), so it is a lower-confidence orbit. |
 
 ## Acknowledgements
 
