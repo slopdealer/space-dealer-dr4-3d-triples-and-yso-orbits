@@ -13,6 +13,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study AS-035, an all-sky Gaia Data Release 4 (DR4) study uniting two under-explored orbital frontiers:
@@ -87,8 +89,19 @@ Every catalogue object of this programme has been re-examined with a set of stan
 
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
-| `5496149737501023616` | J062255.7-562212 | Unchanged: Gold Discovery | A companion to nu Pic was previously suggested only by the proper motion anomaly of Kervella et al. (2019); it has a WDS entry (06229-5622), and the two orbits reported here are new. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.1 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `5496149737501023616` | J062255.7-562212 | Unchanged: Gold Discovery | A companion to nu Pic was previously suggested only by the proper motion anomaly of Kervella et al. (2019); it has a WDS entry (06229-5622), and the two orbits reported here are new. This position is in the Kostov et al. (2025, ApJS 279, 50) list of TESS targets selected by machine learning for possible eclipses; that list is not a catalogue of confirmed eclipsing binaries (corrected 11 December 2026). |
 | `6002929902484820992` | J153722.7-401800 | Unchanged: Known Object (Independent Recovery) | The 34.8-day spectroscopic orbit of this young star was first published in Gaia DR3 (Gaia Collaboration, Arenou et al. 2023); Gaia DR4 adds the inclination and companion mass. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 26.2 against 26.8 needed; parallax significance 504.9 against 575.5 needed; eccentricity error 0.042 against a maximum of 0.036), so it is a lower-confidence orbit. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `3655232162074696192` | HD 128563 | Not in the site catalogue | HD 128563 is the known quadruple system A 2227 in the Multiple Star Catalog (Tokovinin 2018): two close pairs, Aa,Ab with a 21.5 year orbit and Ba,Bb with a 21.9 year orbit, which orbit each other every 594 years at 1.3 arcsec; all four stars have been resolved. The 1.28 arcsec neighbour discussed in this study is component B, and the 2+2 quadruple left open here is already established. The 1,089 day Gaia DR4 orbit is not in the catalogue and is probably affected by the known pairs (Gaia DR3 RUWE 19), so it should not be read as a new companion. |
+| `3222441772379447424` | J053818.8+005219 | Gold Discovery | Also listed as an ATLAS variable (Heinze et al. 2018) with a 2.14 day period, which differs from the 4.61 day period reported here. |
 
 ## Acknowledgements
 
