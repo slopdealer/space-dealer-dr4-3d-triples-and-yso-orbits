@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 Supplementary Multiple-Orbit Triples and Young-Star Binary Orbits: Mutual Inclinations, a Join-Key Note and an Infrared-Nebula Trap (AS-035)",
   "upload_type": "dataset",
-  "description": "Combines the 1,153-row Gaia DR4 supplementary multiple-orbit table (37 triples with two 3D orbits) with 4,268 two-body orbits of young stellar objects. The table is internally consistent to 1e-12 degrees, and mutual inclinations formally place 10 of 37 triples inside the Kozai-Lidov range on both node choices, though most outer periods exceed the Gaia DR4 time span and the inclination errors are probably underestimated; the claimed relativity-quenched triple TYC 6962-322-1 rests on an inner orbit too large for its double-lined pair. Among the young stars, 55.6% of warm-disk binaries have extended AllWISE profiles that mimic a disk excess, and nss_masses must be joined on source_id because solution_id differs between tables by design. Several featured stars are known multiples or binaries, including gamma Tuc (MSC 23174-5814), HD 290409 and IRAS 15340-4008, to which Gaia DR4 adds orbits. Version 1.2.1 (2026-12-11) lists the catalogue audit table of 11 December 2026 in the SHA-256 manifest. It supersedes version 1.2.0. Full paper: https://slopdealer.com/research/papers/as-035/",
+  "description": "Combines the 1,153-row Gaia DR4 supplementary multiple-orbit table (37 triples with two 3D orbits) with 4,268 two-body orbits of young stellar objects. The table is internally consistent to 1e-12 degrees, and mutual inclinations formally place 10 of 37 triples inside the Kozai-Lidov range on both node choices, though most outer periods exceed the Gaia DR4 time span and the inclination errors are probably underestimated; the claimed relativity-quenched triple TYC 6962-322-1 rests on an inner orbit too large for its double-lined pair. Among the young stars, 55.6% of warm-disk binaries have extended AllWISE profiles that mimic a disk excess, and nss_masses must be joined on source_id because solution_id differs between tables by design. Several featured stars are known multiples or binaries, including gamma Tuc (MSC 23174-5814), HD 290409 and IRAS 15340-4008, to which Gaia DR4 adds orbits. The orbit discussion identifies HD 128563 as the established quadruple A 2227 and its resolved neighbour as component B. Full paper: https://slopdealer.com/research/papers/as-035/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -31,5 +31,6 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-11"
+  "publication_date": "2026-12-11",
+  "version": "1.2.2"
 }
