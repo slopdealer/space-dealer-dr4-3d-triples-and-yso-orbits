@@ -4,17 +4,17 @@
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "generated_utc": "2026-12-07T16:22:56Z",
   "line_endings": "LF",
-  "file_count": 12,
+  "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2038,
-      "sha256": "e1cbe26db01ba322e3981b4b8d86cbeda81cfbebb03f27df473941fd27c3f2e2"
+      "bytes": 1986,
+      "sha256": "2e2939239204e5be948731670d54bad96b335ac3f9eaf3786c2dad9e31055ddf"
     },
     {
       "path": "CITATION.cff",
       "bytes": 678,
-      "sha256": "6e4e860573790390be0a25bac102f02f3e13e5410eefd40bf9e7f11c87808d50"
+      "sha256": "1c3fbe66e7d8d2b1da2a9b996db7d94b33ccd1759953249579655c93501e638c"
     },
     {
       "path": "figures/fig1_3d_triples_mutual_inclination_and_stability.png",
@@ -65,6 +65,11 @@
       "path": "verify_as035.py",
       "bytes": 15007,
       "sha256": "27636acdeaeb35d4a7108be9b6317858e9546f4dbe0753e8726e903bb8a8e8fe"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 900,
+      "sha256": "d3c375ab6dcf298bf1e696a2d9b960f053ceedb3794d9573c049119f2018e832"
     }
   ]
 }
